@@ -1,7 +1,8 @@
 # Contributing to ciqol
 
 Thanks for taking the time to contribute! 🎉 The following is a set of
-guidelines for contributing to projects in the ciqol organization. These are
+guidelines for contributing to projects in the ciqol organization — the developer
+tooling we build around CI/CD, code quality, standards and shared libraries. These are
 mostly guidelines, not rules — use your best judgment and feel free to propose
 changes to this document in a pull request.
 
@@ -15,8 +16,8 @@ uphold this code.
 
 ### Reporting bugs
 
-- Search [existing issues](https://github.com/orgs/ciqol/repositories) first to
-  avoid duplicates.
+- Search [existing issues](https://github.com/search?q=org%3Aciqol+is%3Aissue&type=issues)
+  across the organization first to avoid duplicates.
 - Open a new issue using the **Bug report** template and include clear steps to
   reproduce, expected behavior, and actual behavior.
 
@@ -45,4 +46,4 @@ uphold this code.
 
 ## Questions
 
-Open an issue or start a discussion. We're happy to help!
+Open an issue on the relevant repository. We're happy to help!
